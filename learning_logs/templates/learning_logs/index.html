@@ -1,0 +1,21 @@
+{% extends "learning_logs/base.html" %}
+{% block content %}
+    <div class="jumbotron">
+        <h1 class="display-3">Track your learning — or shoot the shiz!</h1>
+
+        <p class="lead">
+            You can make your very own digital logs to track your learning progress.
+            You can also list the topics you're learning about. When you learn something new,
+            summarize it with a new entry. If you have some shiz to shoot, write it down.
+        </p>
+
+        <a class="btn btn-primary" href="{% url 'users:register' %}" role="button">Register &raquo;</a>
+    </div>
+
+    <p>Learning Log</p>
+
+    <p>
+        Learning log helps to keep track of my learning, for any and all topics I'm learning about at the point in time.
+        Results may vary.
+    </p>
+{% endblock content %}
